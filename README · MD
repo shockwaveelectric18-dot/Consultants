@@ -1,0 +1,34 @@
+# Consultants Platform
+
+Single-page, SEO-optimised landing article targeting the keyword **"neurodivergent coach near me"**.
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | Main page: luxury, premium, animated theme with a 1,500+ word article |
+| `robots.txt` | Allows all crawlers and points to the sitemap |
+| `sitemap.xml` | Sitemap with the page and its main image |
+| `README.md` | This file |
+
+## Features
+
+- Semantic HTML: one `h1`, structured `h2` / `h3` headings, `article`, `figure`, `nav`
+- On-page SEO: title, meta description, canonical, Open Graph, Twitter card
+- JSON-LD structured data: `Article` and `FAQPage`
+- Lightweight images with descriptive alt text, width/height set and lazy loading
+- Luxury palette: midnight navy, deep plum and champagne gold
+- Animations: floating background glow, shimmering heading, scroll reveal, hover effects (disabled automatically for users who prefer reduced motion)
+- Fully responsive, no external JS libraries
+- No phone number and no call button
+
+## Link rule
+
+The anchor text **"Click Here"** appears once only, in the second paragraph, pointing to `http://www.olliedx.com/consultants/`.
+
+## Before publishing
+
+1. Replace `https://www.olliedx.com/` in the canonical tag, Open Graph URL, JSON-LD, `robots.txt` and `sitemap.xml` with the final live URL of this page if it differs.
+2. Optionally download the Unsplash images, host them on your own server and update the `src` paths for maximum speed and reliability.
+3. Upload all four files to the site root.
+4. Submit `sitemap.xml` in Google Search Console.
